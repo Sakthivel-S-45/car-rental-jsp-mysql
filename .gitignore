@@ -1,0 +1,12 @@
+# Eclipse build output
+bin/
+build/
+.metadata/
+*.class
+
+# Local secrets
+config.properties
+
+# Editor files
+*.swp
+.DS_Store
